@@ -1,0 +1,4 @@
+__pycache__/
+*.log
+btc_1m_data.csv
+data/
